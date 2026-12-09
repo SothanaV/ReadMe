@@ -49,6 +49,7 @@ Personal reference documentation for DevOps, infrastructure, and development wor
 | [proxmox-cloudinit-vm.md](linux/proxmox-cloudinit-vm.md) | Create cloud-init VMs on Proxmox |
 | [report-server-linux.md](linux/report-server-linux.md) | Server resource reporting script |
 | [team-for-linux.md](linux/team-for-linux.md) | Install Teams for Linux (deb from GitHub releases) |
+| [netwotk-limit.md](linux/netwotk-limit.md) | Limit interface bandwidth with Wondershaper / tc |
 
 ---
 
